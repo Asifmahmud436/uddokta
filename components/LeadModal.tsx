@@ -134,7 +134,7 @@ export const LeadModal: React.FC<ModalProps> = ({ isOpen, onClose }) => {
               </div>
 
               <div>
-                <label htmlFor="business" className="block text-sm font-medium text-slate-700 mb-1">Project/Business Name (প্রজেক্ট বা ব্যাবসার নাম)</label>
+                <label htmlFor="business" className="block text-sm font-medium text-slate-700 mb-1">Project/Business Details (প্রজেক্ট বা ব্যাবসার নাম)</label>
                 <input
                   type="text"
                   id="business"

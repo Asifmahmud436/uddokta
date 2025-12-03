@@ -60,7 +60,7 @@ export const Footer: React.FC<FooterProps> = ({ onCtaClick }) => {
           </div>
         </div>
         <div className="mt-8 border-t border-slate-200 pt-8 text-center text-slate-400 text-sm">
-          &copy; {new Date().getFullYear()} EasyShop BD. All rights reserved.
+          &copy; {new Date().getFullYear()} উদ্যোক্তা. All rights reserved.
         </div>
       </div>
     </footer>

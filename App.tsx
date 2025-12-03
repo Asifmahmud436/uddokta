@@ -15,10 +15,10 @@ const App: React.FC = () => {
   const closeModal = () => setIsModalOpen(false);
 
   return (
-    <div className="min-h-screen bg-white selection:bg-primary-100 selection:text-primary-900">
+    <div className="min-h-screen bg-white selection:bg-primary-100 selection:text-primary-900 ">
       
       {/* Minimal Header */}
-      <header className="fixed w-full bg-white/80 backdrop-blur-md z-30 border-b border-slate-100">
+      <header className="fixed w-full bg-white/80 backdrop-blur-md z-30 border-b border-slate-100 ">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="text-xl font-bold text-slate-900 tracking-tight">
             উদ্যোক্তা
